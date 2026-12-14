@@ -46,7 +46,7 @@ from sklearn.tree import DecisionTreeClassifier
 # 1. CONFIGURATION AND DATA LOADING
 # ---------------------------------------------------------------------
 
-DATA_FILE = Path("kidney_disease_dataset.csv")
+DATA_FILE = Path("../01 Data: Kidney Disease Dataset/kidney_disease_dataset.csv")
 OUTPUT_DIR = Path("outputs")
 OUTPUT_DIR.mkdir(exist_ok=True)
 
