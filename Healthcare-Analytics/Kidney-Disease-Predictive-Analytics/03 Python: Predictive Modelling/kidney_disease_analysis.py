@@ -1,8 +1,7 @@
 import pandas as pd
 
-Kidney_dataset = pd.read_csv(
-    r"C:\Users\HomePC\Documents\DATA ANALYSIS\Kidney Disease Project\01_Raw_Data\kidney_disease_dataset.csv"
-)
+Kidney_dataset = pd.read_csv("../01 Data: Kidney Disease Dataset/kidney_disease_dataset.csv")
+
 # Create a unique analytical ID for every record
 Kidney_dataset.insert(
     0,
