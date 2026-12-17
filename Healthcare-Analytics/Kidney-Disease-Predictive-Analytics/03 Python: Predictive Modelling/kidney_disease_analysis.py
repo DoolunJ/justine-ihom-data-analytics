@@ -95,10 +95,7 @@ ckd_performance = pd.DataFrame({
 })
 
 # Export CKD performance metrics to CSV
-ckd_performance.to_csv(
-    "ckd_model_performance.csv",
-    index=False
-)
+ckd_performance.to_csv("../04 Model Outputs/ckd_model_performance.csv", index=False)
 
 # Display the exported metrics
 print("\nCKD model performance exported successfully.")
@@ -223,10 +220,8 @@ ckd_predictions_output = pd.DataFrame({
     'CKD_Probability': ckd_probabilities[:, 1]
 })
 # Export the CKD predictions to a CSV file
-ckd_predictions_output.to_csv(
-    "ckd_test_predictions.csv",
-    index=False
-)
+ckd_test_predictions.to_csv("../04 Model Outputs/ckd_test_predictions.csv", index=False)
+
 
 # Confirm that the file has been created
 print("\nCKD predictions exported successfully.")
@@ -471,10 +466,7 @@ ckd_all_predictions = pd.concat(
 
 
 # Export the combined predictions for Power BI
-ckd_all_predictions.to_csv(
-    'ckd_all_model_predictions.csv',
-    index=False
-)
+ckd_all_predictions.to_csv("../04 Model Outputs/ckd_all_model_predictions.csv", index=False)
 
 # Confirm successful export
 print("\nAll CKD model predictions exported successfully.")
@@ -518,10 +510,7 @@ feature_importance_comparison = pd.concat(
 )
 
 # Export feature importance results for Power BI
-feature_importance_comparison.to_csv(
-    'ckd_feature_importance_comparison.csv',
-    index=False
-)
+ckd_feature_importance_comparison.to_csv("../04 Model Outputs/ckd_feature_importance_comparison.csv", index=False)
 
 # Confirm successful export
 print("\nFeature importance comparison exported successfully.")
@@ -573,10 +562,8 @@ dialysis_confusion_export = pd.DataFrame(
 )
 
 # Export the combined confusion matrices
-dialysis_confusion_export.to_csv(
-    "dialysis_confusion_matrices.csv",
-    index=False
-)
+dialysis_confusion_export.to_csv("../04 Model Outputs/dialysis_confusion_matrices.csv", index=False)
+
 
 # Confirm successful export
 print("\nDialysis confusion matrices exported successfully.")
@@ -645,10 +632,7 @@ dialysis_train_test_performance = pd.DataFrame(
 )
 
 # Export performance results
-dialysis_train_test_performance.to_csv(
-    "dialysis_model_performance.csv",
-    index=False
-)
+dialysis_train_test_performance.to_csv("../04 Model Outputs/dialysis_model_performance.csv", index=False)
 
 # Confirm successful export
 print("\nDIALYSIS MODEL PERFORMANCE")
@@ -691,10 +675,7 @@ dialysis_feature_importance.insert(
 )
 
 # Export feature importance to CSV
-dialysis_feature_importance.to_csv(
-    "dialysis_logistic_regression_feature_importance.csv",
-    index=False
-)
+dialysis_feature_importance.to_csv("../04 Model Outputs/dialysis_logistic_regression_feature_importance.csv", index=False)
 
 # Display the results
 print("\nDIALYSIS LOGISTIC REGRESSION FEATURE IMPORTANCE")
