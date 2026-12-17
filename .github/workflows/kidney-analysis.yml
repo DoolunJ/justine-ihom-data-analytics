@@ -1,1 +1,38 @@
+name: Run Kidney Disease Analysis
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'Kidney-Disease-Predictive-Analytics/03 Python: Predictive Modelling/**'
+      - 'Kidney-Disease-Predictive-Analytics/01 Data: Kidney Disease Dataset/**'
+      - '.github/workflows/kidney-analysis.yml'
+
+jobs:
+  run-analysis:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install libraries
+        run: |
+          pip install pandas numpy scikit-learn matplotlib seaborn
+
+      - name: Run Python analysis
+        run: |
+          cd "Kidney-Disease-Predictive-Analytics/03 Python: Predictive Modelling"
+          python kidney_disease_analysis.py
+
+      - name: Save CSV outputs
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update kidney disease model outputs"
+          file_pattern: "Kidney-Disease-Predictive-Analytics/04 Model Outputs/*.csv"
 
