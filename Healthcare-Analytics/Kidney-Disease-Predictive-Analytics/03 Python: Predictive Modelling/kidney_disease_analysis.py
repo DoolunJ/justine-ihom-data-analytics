@@ -510,7 +510,7 @@ feature_importance_comparison = pd.concat(
 )
 
 # Export feature importance results for Power BI
-ckd_feature_importance_comparison.to_csv("../04 Model Outputs/ckd_feature_importance_comparison.csv", index=False)
+feature_importance_comparison.to_csv("../04 Model Outputs/ckd_feature_importance_comparison.csv", index=False)
 
 # Confirm successful export
 print("\nFeature importance comparison exported successfully.")
