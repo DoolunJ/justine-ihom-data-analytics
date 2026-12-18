@@ -220,7 +220,7 @@ ckd_predictions_output = pd.DataFrame({
     'CKD_Probability': ckd_probabilities[:, 1]
 })
 # Export the CKD predictions to a CSV file
-ckd_test_predictions.to_csv("../04 Model Outputs/ckd_test_predictions.csv", index=False)
+ckd_predictions_output.to_csv("../04 Model Outputs/ckd_test_predictions.csv", index=False)
 
 
 # Confirm that the file has been created
