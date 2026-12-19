@@ -29,7 +29,10 @@ jobs:
         run: |
           cd "Healthcare-Analytics/Kidney-Disease-Predictive-Analytics/03 Python: Predictive Modelling"
           python kidney_disease_analysis.py
-
+      - name: Check generated CSV files
+        run: |
+          echo "Checking model output folder..."
+          ls -lah "Healthcare-Analytics/Kidney-Disease-Predictive-Analytics/04 Model Outputs"
       - name: Save CSV outputs
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
