@@ -1,0 +1,22 @@
+Model,Feature,Importance
+Logistic Regression,Age,-0.00021691973969635293
+Logistic Regression,Creatinine_Level,0.014099783080260275
+Logistic Regression,BUN,0.06724511930585682
+Logistic Regression,Diabetes,-0.0008676789587852673
+Logistic Regression,Hypertension,-0.0023861171366594824
+Logistic Regression,GFR,0.26268980477223425
+Logistic Regression,Urine_Output,-0.0036876355748373334
+Decision Tree,Age,0.0
+Decision Tree,Creatinine_Level,0.05921908893709327
+Decision Tree,BUN,0.16334056399132318
+Decision Tree,Diabetes,0.0
+Decision Tree,Hypertension,0.0
+Decision Tree,GFR,0.35553145336225594
+Decision Tree,Urine_Output,0.0
+Random Forest,Age,0.0
+Random Forest,Creatinine_Level,0.05921908893709327
+Random Forest,BUN,0.16334056399132318
+Random Forest,Diabetes,0.0
+Random Forest,Hypertension,0.0
+Random Forest,GFR,0.35553145336225594
+Random Forest,Urine_Output,0.0

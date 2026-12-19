@@ -1,0 +1,8 @@
+Rank,Feature,Importance_Mean,Importance_Std
+1,GFR,0.5065934065934066,0.0
+2,Creatinine_Level,0.0,0.0
+3,Age,0.0,0.0
+4,BUN,0.0,0.0
+5,Diabetes,0.0,0.0
+6,Hypertension,0.0,0.0
+7,Urine_Output,0.0,0.0
