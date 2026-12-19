@@ -39,3 +39,4 @@ jobs:
           commit_message: "Update kidney disease model outputs"
           file_pattern: "Healthcare-Analytics/Kidney-Disease-Predictive-Analytics/04 Model Outputs/*.csv"
           add_options: "-f"
+          skip_dirty_check: true
