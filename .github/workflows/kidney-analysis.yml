@@ -33,7 +33,7 @@ jobs:
         run: |
           echo "Checking model output folder..."
           ls -lah "Healthcare-Analytics/Kidney-Disease-Predictive-Analytics/04 Model Outputs"
-           - name: Save CSV outputs
+      - name: Save CSV outputs
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Update kidney disease model outputs"
