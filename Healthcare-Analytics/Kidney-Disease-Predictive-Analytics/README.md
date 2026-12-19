@@ -15,7 +15,6 @@ An end-to-end healthcare analytics project exploring Chronic Kidney Disease clas
 - Python
 - Pandas
 - Scikit-learn
-- NumPy
 - Microsoft Power BI
 - DAX
 - Microsoft Excel
