@@ -29,14 +29,11 @@ jobs:
         run: |
           cd "Healthcare-Analytics/Kidney-Disease-Predictive-Analytics/03 Python: Predictive Modelling"
           python kidney_disease_analysis.py
-      - name: Check generated CSV files
-        run: |
-          echo "Checking model output folder..."
-          ls -lah "Healthcare-Analytics/Kidney-Disease-Predictive-Analytics/04 Model Outputs"
       - name: Save CSV outputs
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "Update kidney disease model outputs"
-          file_pattern: "Healthcare-Analytics/Kidney-Disease-Predictive-Analytics/04 Model Outputs/*.csv"
-          add_options: "-f"
+        run: |
+          git add -f -- "Healthcare-Analytics/Kidney-Disease-Predictive-Analytics/04 Model Outputs/"*.csv
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet || git commit -m "Update kidney disease model outputs"
+          git push
           skip_dirty_check: true
