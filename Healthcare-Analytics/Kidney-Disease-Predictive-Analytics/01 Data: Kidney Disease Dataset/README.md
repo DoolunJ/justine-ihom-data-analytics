@@ -34,7 +34,7 @@ The dataset contains nine original variables describing patient demographics, cl
 | `CKD_Status` | Chronic Kidney Disease classification |
 | `Dialysis_Needed` | Dialysis requirement classification |
 
-## 4. Analytical Application
+## 4. Intended Use
 
 The dataset supports two predictive modelling objectives:
 
