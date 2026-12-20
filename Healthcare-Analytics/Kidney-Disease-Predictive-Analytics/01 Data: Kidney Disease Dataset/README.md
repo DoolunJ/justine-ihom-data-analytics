@@ -1,5 +1,4 @@
 This folder contains the dataset used for kidney disease analysis.
-# Kidney Disease Dataset
 
 ## 1. Dataset Description
 
