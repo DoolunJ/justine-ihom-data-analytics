@@ -1,5 +1,3 @@
-# Dialysis Predictive Modelling
-
 # Dialysis Prediction: Predictive Modelling Findings
 
 ## 1. Project Overview
