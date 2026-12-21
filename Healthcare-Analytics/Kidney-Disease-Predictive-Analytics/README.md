@@ -45,10 +45,10 @@ Kidney-Disease-Predictive-Analytics/
 │
 ├── 06 Images: Dashboard Screenshots/
 │
-├── 07 project findings: ckd-prediction/
+├── 07 Project Findings: CKD-Prediction/
 │   └── README.md
 │
-├── 08 project findings: dialysis-prediction/
+├── 08 Project Findings: Dialysis-Prediction/
 │   └── README.md
 │
 └── README.md
