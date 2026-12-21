@@ -12,8 +12,7 @@ The analysis used a synthetic kidney disease dataset containing 2,304 records.
 
 **Target variable:** `Dialysis_Needed`
 
-## 2. Dialysis Distribution and Class Imbalance
-
+## 2. Dialysis Distribution 
 The initial analysis examined the distribution of records according to dialysis classification.
 
 | Classification | Records | Percentage |
@@ -25,23 +24,6 @@ The initial analysis examined the distribution of records according to dialysis 
 Only 31 records were classified as requiring dialysis, representing 1.35% of the dataset.
 
 This indicates a significant class imbalance, with the dialysis-negative group accounting for 98.65% of the records.
-
-### Why class imbalance matters
-
-In an imbalanced dataset, a model can achieve high accuracy simply by predicting the majority class.
-
-For example, a model that classified every record as not requiring dialysis would achieve approximately 98.65% accuracy while failing to identify any dialysis-positive records.
-
-For this reason, accuracy alone would not provide a reliable assessment of the model.
-
-The evaluation therefore considered:
-
-- Accuracy
-- Sensitivity
-- Specificity
-- Precision
-- F1-score
-- Confusion matrix results
 
 ## 3. Predictive Modelling Approach
 
