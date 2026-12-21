@@ -19,18 +19,40 @@ The project was developed to:
 - Investigate the importance of clinical predictors.
 - Build interactive Power BI dashboards for communicating analytical findings.
 
-## 2. Project Components
 
-The project is organised into eight stages:
+## 2. Project Structure
 
-1. Kidney disease dataset.
-2. Data preparation and analysis using Excel.
-3. Predictive modelling using Python.
-4. Model outputs and exported results.
-5. Interactive Power BI dashboards.
-6. Dashboard screenshots and visual documentation.
-7. CKD prediction findings.
-8. Dialysis prediction findings.
+```text
+Kidney-Disease-Predictive-Analytics/
+│
+├── 01 Data: Kidney Disease Dataset/
+│
+├── 02 Excel: Data Preparation and Analysis/
+│
+├── 03 Python: Predictive Modelling/
+│   └── kidney_disease_analysis.py
+│
+├── 04 Model Outputs/
+│   ├── ckd_model_performance.csv
+│   ├── ckd_test_predictions.csv
+│   ├── ckd_all_model_predictions.csv
+│   ├── ckd_feature_importance_comparison.csv
+│   ├── dialysis_confusion_matrices.csv
+│   ├── dialysis_model_performance.csv
+│   └── dialysis_logistic_regression_feature_importance.csv
+│
+├── 05 Power BI: Interactive Dashboards/
+│
+├── 06 Images: Dashboard Screenshots/
+│
+├── 07 project findings: ckd-prediction/
+│   └── README.md
+│
+├── 08 project findings: dialysis-prediction/
+│   └── README.md
+│
+└── README.md
+```
 
 ## 3. Tools and Technologies
 
@@ -98,7 +120,7 @@ GFR emerged as the dominant predictor in the CKD analysis.
 
 The Decision Tree and Random Forest models also produced near-perfect classification results, highlighting the need to investigate the relationship between the synthetic dataset's target labels and predictor variables.
 
-**Detailed findings:** [CKD Prediction Findings](./07%20project%20findings:%20ckd-prediction/)
+**Detailed findings:** [CKD Prediction Findings](./07%20project%20findings:%20ckd-prediction/README.md)
 
 ### 5.2 Dialysis Prediction
 
@@ -120,40 +142,9 @@ The test confusion matrix recorded six true positives and 455 true negatives, wi
 
 These results require cautious interpretation because only six dialysis-positive records were present in the test subset.
 
-**Detailed findings:** [Dialysis Prediction Findings](./08%20project%20findings:%20dialysis-prediction/)
+**Detailed findings:** [Dialysis Prediction Findings](./08%20project%20findings:%20dialysis-prediction/README.md)
 
-## 6. Model Outputs
-
-The Python analysis generates seven CSV output files, stored in the `04 Model Outputs` folder.
-
-| File | Description |
-|---|---|
-| `ckd_model_performance.csv` | CKD model performance metrics |
-| `ckd_test_predictions.csv` | CKD test predictions |
-| `ckd_all_model_predictions.csv` | Combined CKD model predictions |
-| `ckd_feature_importance_comparison.csv` | CKD feature importance comparison |
-| `dialysis_confusion_matrices.csv` | Dialysis training and test confusion matrices |
-| `dialysis_model_performance.csv` | Dialysis model performance metrics |
-| `dialysis_logistic_regression_feature_importance.csv` | Dialysis permutation feature importance |
-
-These outputs support further analysis and visualisation in Power BI.
-
-## 7. Power BI Interactive Dashboards
-
-Microsoft Power BI was used to develop interactive dashboards for communicating the analytical results.
-
-The dashboards include:
-
-- CKD classification analysis.
-- CKD model performance comparison.
-- Dialysis predictive modelling.
-- Training and test confusion matrices.
-- Model performance indicators.
-- Feature importance visualisations.
-
-The dashboards allow users to explore model results and examine classification performance through visual reporting.
-
-## 8. GitHub Actions Automation
+## 6. GitHub Actions Automation
 
 GitHub Actions was configured to automate the execution of the Python analysis.
 
@@ -170,41 +161,7 @@ The workflow can be triggered manually or through relevant changes to project fi
 
 **Workflow file:** `.github/workflows/kidney-analysis.yml`
 
-## 9. Project Structure
-
-```text
-Kidney-Disease-Predictive-Analytics/
-│
-├── 01 Data: Kidney Disease Dataset/
-│
-├── 02 Excel: Data Preparation and Analysis/
-│
-├── 03 Python: Predictive Modelling/
-│   └── kidney_disease_analysis.py
-│
-├── 04 Model Outputs/
-│   ├── ckd_model_performance.csv
-│   ├── ckd_test_predictions.csv
-│   ├── ckd_all_model_predictions.csv
-│   ├── ckd_feature_importance_comparison.csv
-│   ├── dialysis_confusion_matrices.csv
-│   ├── dialysis_model_performance.csv
-│   └── dialysis_logistic_regression_feature_importance.csv
-│
-├── 05 Power BI: Interactive Dashboards/
-│
-├── 06 Images: Dashboard Screenshots/
-│
-├── 07 project findings: ckd-prediction/
-│   └── README.md
-│
-├── 08 project findings: dialysis-prediction/
-│   └── README.md
-│
-└── README.md
-```
-
-## 10. Reproducibility and Automation
+## 7. Reproducibility and Automation
 
 The Python analysis script and generated model outputs are maintained in GitHub.
 
@@ -212,7 +169,7 @@ GitHub Actions automates the execution of the analysis and publishing of the res
 
 This supports repeatable analysis, version control and easier project maintenance.
 
-## 11. Clinical Considerations and Limitations
+## 8. Clinical Considerations and Limitations
 
 The project uses synthetic patient profiles for educational and analytical purposes. The dataset does not represent actual hospital patients.
 
@@ -222,7 +179,7 @@ Before any clinical application, the models would require evaluation using suita
 
 Predictive outputs should support investigation and decision-making, not replace professional medical judgement.
 
-## 12. Conclusion
+## 9. Conclusion
 
 This project demonstrates an end-to-end healthcare analytics workflow, combining data preparation, exploratory analysis, machine learning, model evaluation, Power BI visualisation and automated execution through GitHub Actions.
 
