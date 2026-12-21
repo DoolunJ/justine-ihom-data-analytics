@@ -144,7 +144,43 @@ These results require cautious interpretation because only six dialysis-positive
 
 [Dialysis Prediction Findings](./08%20Project%20Findings%3A%20Dialysis-Prediction/README.md)
 
-## 6. GitHub Actions Automation
+## 6. Power BI Interactive Dashboards
+
+Microsoft Power BI was used to develop interactive dashboards for exploring kidney disease patterns, identifying risk factors and evaluating predictive model performance.
+
+The project includes five dashboard views:
+
+### 6.1 CKD Analytics Overview
+
+![CKD Analytics Overview](./06%20Images%3A%20Dashboard%20screenshots/CKD%20Analytics%20Overview.jpg)
+
+Provides an overview of the dataset and key CKD indicators.
+
+### 6.2 CKD Distribution and Risk Factor Analysis
+
+![CKD Distribution and Risk Factor Analysis](./06%20Images%3A%20Dashboard%20screenshots/CKD%20Distribution%20%26%20Risk%20Factor%20Analysis.jpg)
+
+Explores CKD distribution and the relationship between clinical indicators and CKD classification.
+
+### 6.3 CKD Identification
+
+![CKD Identification](./06%20Images%3A%20Dashboard%20screenshots/CKD%20Identification.jpg)
+
+Presents CKD identification patterns across the dataset.
+
+### 6.4 CKD Predictive Modelling
+
+![CKD Predictive Modelling](./06%20Images%3A%20Dashboard%20screenshots/CKD%20Predictive%20Modelling.jpg)
+
+Communicates model performance and predictive classification results.
+
+### 6.5 Dialysis Predictive Modelling
+
+![Dialysis Predictive Modelling](./06%20Images%3A%20Dashboard%20screenshots/Dialysis%20Predictive%20Modelling.jpg)
+
+Presents dialysis prediction performance, confusion matrix results and feature importance.
+
+## 7. GitHub Actions Automation
 
 GitHub Actions was configured to automate the execution of the Python analysis.
 
@@ -161,7 +197,7 @@ The workflow can be triggered manually or through relevant changes to project fi
 
 **Workflow file:** `.github/workflows/kidney-analysis.yml`
 
-## 7. Reproducibility and Automation
+## 8. Reproducibility and Automation
 
 The Python analysis script and generated model outputs are maintained in GitHub.
 
@@ -169,7 +205,7 @@ GitHub Actions automates the execution of the analysis and publishing of the res
 
 This supports repeatable analysis, version control and easier project maintenance.
 
-## 8. Clinical Considerations and Limitations
+## 9. Clinical Considerations and Limitations
 
 The project uses synthetic patient profiles for educational and analytical purposes. The dataset does not represent actual hospital patients.
 
@@ -179,7 +215,7 @@ Before any clinical application, the models would require evaluation using suita
 
 Predictive outputs should support investigation and decision-making, not replace professional medical judgement.
 
-## 9. Conclusion
+## 10. Conclusion
 
 This project demonstrates an end-to-end healthcare analytics workflow, combining data preparation, exploratory analysis, machine learning, model evaluation, Power BI visualisation and automated execution through GitHub Actions.
 
