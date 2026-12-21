@@ -120,7 +120,7 @@ GFR emerged as the dominant predictor in the CKD analysis.
 
 The Decision Tree and Random Forest models also produced near-perfect classification results, highlighting the need to investigate the relationship between the synthetic dataset's target labels and predictor variables.
 
-**Detailed findings:** [CKD Prediction Findings](./07%20project%20findings:%20ckd-prediction/README.md)
+[CKD Prediction Findings](./07%20Project%20Findings%3A%20CKD-Prediction/README.md)
 
 ### 5.2 Dialysis Prediction
 
@@ -142,7 +142,7 @@ The test confusion matrix recorded six true positives and 455 true negatives, wi
 
 These results require cautious interpretation because only six dialysis-positive records were present in the test subset.
 
-**Detailed findings:** [Dialysis Prediction Findings](./08%20project%20findings:%20dialysis-prediction/README.md)
+[Dialysis Prediction Findings](./08%20Project%20Findings%3A%20Dialysis-Prediction/README.md)
 
 ## 6. GitHub Actions Automation
 
