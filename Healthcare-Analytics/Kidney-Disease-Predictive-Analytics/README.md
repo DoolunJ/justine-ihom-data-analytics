@@ -27,7 +27,7 @@ Kidney-Disease-Predictive-Analytics/
 │
 ├── 01 Data: Kidney Disease Dataset/
 │
-├── 02 Excel: Data Preparation and Analysis/
+├── 02 Excel: Data Preparation and EDA/
 │
 ├── 03 Python: Predictive Modelling/
 │   └── kidney_disease_analysis.py
